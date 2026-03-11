@@ -1,0 +1,11 @@
+server:
+  port: 4567
+
+spring:
+  application:
+    name: b-service
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: myuser
+    password: mypassword

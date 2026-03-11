@@ -7,7 +7,9 @@
 
     <modules>
         <module>api-gateway</module>
+        <module>rabbitmq-common-service</module>
         <module>authentication-service</module>
         <module>Other</module>
+        <module>b-service</module>
     </modules>
 </project>

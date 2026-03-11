@@ -153,7 +153,11 @@ public class SecurityConfig {
 //                .cors(Customizer.withDefaults()) // ✨ ADD THIS LINE to enable CORS
                 .authorizeHttpRequests(auth -> auth
                         // Update these to match the new controller paths
-                        .requestMatchers("/public").permitAll()
+                        .requestMatchers("/public","/get").permitAll()
+
+//                                .requestMatchers("/public").permitAll()
+
+//                                .requestMatchers("/public", "/api/other/public").permitAll()
 
                         // Update this to include /other/
 //                        .requestMatchers("/api/other/admin").hasAuthority("USER_MANAGEMENT")
